@@ -1,0 +1,11 @@
+id,kind,statement,proof,evidence,scope
+QS-001,rigidity,constant entropy iff constant complete Schmidt spectrum,entropy-and-dimension.md#qs-001--entropyspectrum-equivalence,analytic proof,general complex linear subspaces
+QS-002,dimension and rigidity,r>d fixed-spectrum output forces constant channel; n>=rs,entropy-and-dimension.md#qs-002--high-input-rigidity-and-exact-dimension,analytic/topological proof,sharp input threshold
+QS-003,classification,uniform spectrum existence and multiplicity-tuple LU classification,flat-spectrum.md#qs-003--uniform-spectrum-existence-and-lu-classes,analytic; bounded exact checks,BFT universal TRO prior art explicitly credited
+QS-004,extension,binomial multiplicity criterion for extending uniform spectrum,flat-spectrum.md#qs-004--extension-criterion,analytic,uniform positive spectrum only
+QS-005,sharp dimension bound,adjacent block inequality and optimal dimension r or r+1,flat-spectrum.md#qs-005--adjacent-block-sharp-bound,analytic; bounded exact checks,specified exterior-power block parameters
+QS-006,moment inequality,second and third moments; algebraic equality characterization,rank-and-moments.md#qs-006--moment-inequalities,analytic,not entire weighted-spectrum classification
+QS-007,multiplicity obstruction,"(m-s)+(n-s)>=b, with equality restrictions",rank-and-moments.md#qs-007--multiplicity-obstruction,analytic,r>=2
+QS-008,full-row-rank bound,n>=s+b+r-2,rank-and-moments.md#qs-008--sharp-full-row-rank-surplus,analytic,"m=s, r>=2; b=1 classical"
+QS-009,optimal family,three-dimensional symmetric-power examples and minimal environment,rank-and-moments.md#qs-009--optimal-symmetric-power-examples,analytic; integer checks,"s=C(l+1,2), n=C(l+2,2)"
+QS-010,explicit existence witness,"four-dimensional subspace in 5x16 with weights (5,5,4,3,3)/20",spin-construction.md,analytic and exact symbolic verification,not claimed minimal environment
