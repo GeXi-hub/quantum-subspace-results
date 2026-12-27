@@ -36,4 +36,4 @@ Related results in the [comprehensive quantum combinatorial register](https://gi
 
 ## Citation and licensing
 
-Cite result ID and immutable commit. No separate Zenodo DOI yet. Original code MIT and original proof/data CC BY 4.0; third-party rights retained. [License scope](LICENSE-RESULTS.md) · [Citation](CITATION.cff) · [Research assistance](AI_ASSISTANCE.md).
+Cite result ID and immutable commit. No separate Zenodo DOI yet. Original code MIT and original proof/data CC BY 4.0; third-party rights retained. [License scope](LICENSE-RESULTS.md) · [Citation](CITATION.cff) · [Research assistance](RESEARCH_ASSISTANCE.md).
