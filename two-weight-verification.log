@@ -1,0 +1,3 @@
+PASS Pauli two-orientation spectra, four-dimensional Choi block polynomial and anticommutation
+PASS singular block ranks 3/4 at weight-ratio 2 and 7/8 at weight-ratio 3
+PASS exact ratio threshold identity t=kappa/(2*(kappa-1)^2)

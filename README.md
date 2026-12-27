@@ -3,7 +3,7 @@
 Constant Schmidt spectra · entropy rigidity · sharp dimension bounds · explicit constructions  
 Curated by Xi Ge · [ORCID](https://orcid.org/0009-0009-3316-5622) · [Research portal](https://gexi-hub.github.io/)
 
-A research register of finite-dimensional complex bipartite linear subspaces whose normalized nonzero vectors have the same entanglement. This initial collection distinguishes full Schmidt-spectrum conditions, uniform positive weights, rank/multiplicity bounds and explicit weighted-spectrum examples. It is not another AME or QMOA existence atlas.
+A research register of finite-dimensional complex bipartite linear subspaces whose normalized nonzero vectors have the same entanglement. This collection distinguishes full Schmidt-spectrum conditions, uniform positive weights, rank/multiplicity bounds and explicit weighted-spectrum examples. It is not another AME or QMOA existence atlas.
 
 ## Representative results
 
@@ -19,14 +19,18 @@ A research register of finite-dimensional complex bipartite linear subspaces who
 | QS-008 | Full-row-rank surplus bound n ≥ s+b+r−2 | [Proof](rank-and-moments.md#qs-008--sharp-full-row-rank-surplus) |
 | QS-009 | Optimal three-dimensional symmetric-power examples, e.g. 6×10 | [Proof](rank-and-moments.md#qs-009--optimal-symmetric-power-examples) |
 | QS-010 | Four-dimensional subspace in C^5⊗C^16, common weights (5,5,4,3,3)/20 | [Explicit construction](spin-construction.md) |
+| QS-011 | Four-dimensional rank-three exterior-square model: weighted normal form and rank-five boundary | [Proof](exterior-square-rank-three.md#qs-011--four-dimensional-exterior-square-model) |
+| QS-012 | Three-dimensional rank-three exterior-square model: two weighted normal forms | [Proof](exterior-square-rank-three.md#qs-012--three-dimensional-exterior-square-model) |
+| QS-013 | Mixed-direction qubit–qutrit fixed-spectrum channel, exact CP criterion and rank-five witnesses | [Proof](mixed-qubit-qutrit.md) |
+| QS-014 | Sharp minimum environment for two-dimensional input and two distinct positive Schmidt weights | [Proof](two-weight-qubit-optimum.md) |
 
-[Result register CSV](results.csv) · [Bounded source/coverage audit](COVERAGE.md) · [Exact verifier](verify.py) · [Replay log](verification.log) · [SHA-256 manifest](SHA256SUMS.txt)
+[Result register CSV](results.csv) · [Bounded source/coverage audit](COVERAGE.md) · [Exact verifier](verify.py) · [Replay log](verification.log) · [Rank-three verifier](verify_rank_three.py) · [Rank-three replay log](rank-three-verification.log) · [Two-weight verifier](verify_two_weight.py) · [Two-weight replay log](two-weight-verification.log) · [SHA-256 manifest](SHA256SUMS.txt)
 
-**Scope:** ten grouped research records, not ten independent first discoveries. Existing Hilbertian TRO representation results, determinantal bounds and symmetric-power techniques are attributed to their original sources. The stronger classification or minimality claims outside the precise statements above are not asserted. Other manuscripts' reviewed text and proofs are not reproduced wholesale; additional results await stand-alone proof verification.
+**Scope:** fourteen grouped research records, not fourteen independent first discoveries. Existing Hilbertian TRO representation results, determinantal bounds and symmetric-power techniques are attributed to their original sources. QS-011–012 classify only the specified exterior-square models of known fixed-rank antecedents. QS-013 gives an explicit family and its exact complete-positivity condition, not global necessity or minimal environment dimensions. The stronger classification or minimality claims outside the precise statements above are not asserted. Other manuscripts' reviewed text and proofs are not reproduced wholesale; additional results await stand-alone proof verification.
 
 ## Reproduction
 
-Use Python 3 with SymPy (see requirements.txt). Run **python verify.py** with assertions enabled. The program independently checks 4,600 adjacent-binomial identities, 99 symmetric-power spectra, and the Clifford witness's exact Choi rank and polynomial norm identity. The analytic proofs above establish the general theorems; these are bounded regression and exact-certificate checks, not a replacement for the proofs.
+Use Python 3 with SymPy (see requirements.txt). Run **python verify.py** with assertions enabled. The program independently checks 4,600 adjacent-binomial identities, 99 symmetric-power spectra, and the Clifford witness's exact Choi rank and polynomial norm identity. Run **python verify_rank_three.py** for the increment: symbolic wedge and compression identities, the mixed pure-state determinant, its generic Choi polynomial, and an exact rank-five Choi witness. Run **python verify_two_weight.py** for QS-014’s exact Pauli-block spectra and singular Choi rank checks. The analytic proofs above establish the general theorems and scoped classifications; these are bounded regression and exact-certificate checks, not a replacement for the proofs.
 
 Related results in the [comprehensive quantum combinatorial register](https://github.com/GeXi-hub/quantum-combinatorial-results) concern distinct structural models; no previous result is re-counted.
 

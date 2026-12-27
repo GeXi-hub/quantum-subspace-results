@@ -1,0 +1,6 @@
+PASS QS-011: symbolic wedge isometry, compression norm, characteristic polynomial, rank-five boundary
+PASS QS-012: both wedge-family characteristic polynomials and generic homogenized compression-trace identities
+PASS pairing-swap identity
+PASS QS-013: generic pure-state determinant and Choi characteristic-polynomial reduction
+PASS exact mixed witness: Choi rank=5, nonzero eigenvalues [1/2, 1/8, 3/8, 3/8, 5/8]
+All exact checks passed.
