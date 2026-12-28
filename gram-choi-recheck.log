@@ -1,0 +1,8 @@
+Gram determinant identity: exact complex fixture passed
+Gram feasibility: two-coordinate pencil polynomial passed
+Choi boundary r=3: exact rank and characteristic polynomial passed
+Choi boundary r=4: exact rank and characteristic polynomial passed
+Choi boundary r=5: exact rank and characteristic polynomial passed
+Choi boundary r=6: exact rank and characteristic polynomial passed
+Choi boundary r=7: exact rank and characteristic polynomial passed
+Choi boundary r=8: exact rank and characteristic polynomial passed

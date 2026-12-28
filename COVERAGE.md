@@ -19,3 +19,7 @@ QS-014 adds the sharp minimum-environment formula for two-dimensional input and 
 ## Additional Paper II R10 recovery (28 December 2026)
 
 QS-015–017 preserve the pencil uniqueness at one total surplus, arithmetic-chain shared-weight criterion and weighted exterior characterization. Determinantal rank bounds (Cubitt–Montanaro–Winter), symmetric powers (Werner and Lieb–Solovej), and the BFT universal TRO theorem and Li et al. triple-product framework are earlier techniques. Explicit statement and scope distinctions are in surplus-pencil-and-weighted.md. The symbolic characteristic polynomials and binomial identities were independently replayed. Other high-dimensional fixed-spectrum necessities and fiber classification claims are still separate audit candidates; none were added on the basis of numerical intervals alone.
+
+## Additional R10 recovery (28 December 2026)
+
+QS-018 records the two-Gram rank frontier and exact decision method; the general multivariate Hermite trace signature is credited to Oleksiyuk (arXiv:2510.23897v2). QS-019 preserves the explicit weighted critical/subcritical existence and CP/rank formulas, not the unverified global necessity, optimum, or full orbit assertions. Werner–Holevo, Plevnik and Choi are earlier sources, and their standard examples are not counted as new discoveries. The exact determinant and Choi tests passed. The high-dimensional rigidity, full rank-three classification, complete r=d and r=d-1 optimality, and quaternionic fiber/interval claims remain separately pending.
