@@ -5,6 +5,10 @@ Curated by Xi Ge · [ORCID](https://orcid.org/0009-0009-3316-5622) · [Research 
 
 A research register of finite-dimensional complex bipartite linear subspaces whose normalized nonzero vectors have the same entanglement. This collection distinguishes full Schmidt-spectrum conditions, uniform positive weights, rank/multiplicity bounds and explicit weighted-spectrum examples. It is not another AME or QMOA existence atlas.
 
+## 30 December — related verified supplementary results
+
+[Rényi-order rigidity](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/RENYI_ORDER_RIGIDITY.md) and [six-dimensional fixed-spectrum construction](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/QS_SIX_DIMENSIONAL_SPECTRUM.md): constant-order rigidity and explicit existence in a 7-by-41 ambient space. No global minimum environment claim. The [fixed dated supplementary archive](https://doi.org/10.5281/zenodo.25791844) includes proof notes, exact programs and checksums. See the [central result register](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/main/HISTORICAL_RESULTS_2026-12-30.md). Prior release counts and DOIs remain unchanged.
+
 ## Representative results
 
 | Record | Statement | Full proof |
